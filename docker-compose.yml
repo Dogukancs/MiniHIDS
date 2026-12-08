@@ -1,0 +1,22 @@
+services:
+  target-server:
+    build: .
+    container_name: hids-target
+    ports:
+      - "8080:8080"
+    networks:
+      - lab-net
+
+  attacker:
+    image: ubuntu:24.04
+    container_name: hids-attacker
+    tty: true
+    stdin_open: true
+    command: >
+      bash -c "DEBIAN_FRONTEND=noninteractive apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y hydra nmap curl && tail -f /dev/null"
+    networks:
+      - lab-net
+
+networks:
+  lab-net:
+    driver: bridge

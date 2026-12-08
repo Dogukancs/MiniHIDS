@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../MiniHIDS.Core/MiniHIDS.Core.csproj" Id="66bc84f2-d2d4-4f42-9d94-8c032d9eabac" />
+  <Project Path="../MiniHIDS.Tests/MiniHIDS.Tests.csproj" Id="dc99056f-215e-4225-b95b-a230047764df" />
+  <Project Path="MiniHIDS.csproj" />
+</Solution>
