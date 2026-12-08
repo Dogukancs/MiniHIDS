@@ -3,37 +3,61 @@
   "WorkspaceRootPath": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{AF00647E-7325-4C43-8542-10B4348522DA}|\u00C7\u00F6z\u00FCm \u00D6\u011Feleri{AF00647E-7325-4C43-8542-10B4348522DA}|C:\\Users\\Dodo\\Documents\\MiniHIDS\\.dockerignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{AF00647E-7325-4C43-8542-10B4348522DA}|\u00C7\u00F6z\u00FCm \u00D6\u011Feleri{AF00647E-7325-4C43-8542-10B4348522DA}|solutionrelative:.dockerignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC99056F-215E-4225-B95B-A230047764DF}|..\\MiniHIDS.Tests\\MiniHIDS.Tests.csproj|c:\\users\\dodo\\documents\\minihids.tests\\minihids.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{66BC84F2-D2D4-4F42-9D94-8C032D9EABAC}|..\\MiniHIDS.Core\\MiniHIDS.Core.csproj|c:\\users\\dodo\\documents\\minihids.core\\minihids.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{66BC84F2-D2D4-4F42-9D94-8C032D9EABAC}|..\\MiniHIDS.Core\\MiniHIDS.Core.csproj|c:\\users\\dodo\\documents\\minihids.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC99056F-215E-4225-B95B-A230047764DF}|..\\MiniHIDS.Tests\\MiniHIDS.Tests.csproj|c:\\users\\dodo\\documents\\minihids.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|c:\\users\\dodo\\documents\\minihids\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|c:\\users\\dodo\\documents\\minihids\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|c:\\users\\dodo\\documents\\minihids\\entrypoint.sh||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|solutionrelative:entrypoint.sh||{3B902123-F8A7-4915-9F01-361F908088D0}"
+      "AbsoluteMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|c:\\users\\dodo\\documents\\minihids\\minihids.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|solutionrelative:minihids.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|c:\\users\\dodo\\documents\\minihids\\docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
       "RelativeMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|solutionrelative:docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|c:\\users\\dodo\\documents\\minihids\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|c:\\users\\dodo\\documents\\minihids\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|c:\\users\\dodo\\documents\\minihids\\entrypoint.sh||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|solutionrelative:entrypoint.sh||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|c:\\users\\dodo\\documents\\minihids\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|c:\\users\\dodo\\documents\\minihids\\minihids.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|solutionrelative:minihids.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|c:\\users\\dodo\\documents\\minihids\\dockerfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|solutionrelative:dockerfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66BC84F2-D2D4-4F42-9D94-8C032D9EABAC}|..\\MiniHIDS.Core\\MiniHIDS.Core.csproj|c:\\users\\dodo\\documents\\minihids.core\\parsing\\ilogparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66BC84F2-D2D4-4F42-9D94-8C032D9EABAC}|..\\MiniHIDS.Core\\MiniHIDS.Core.csproj|c:\\users\\dodo\\documents\\minihids.core\\models\\alert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66BC84F2-D2D4-4F42-9D94-8C032D9EABAC}|..\\MiniHIDS.Core\\MiniHIDS.Core.csproj|c:\\users\\dodo\\documents\\minihids.core\\models\\logevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC99056F-215E-4225-B95B-A230047764DF}|..\\MiniHIDS.Tests\\MiniHIDS.Tests.csproj|c:\\users\\dodo\\documents\\minihids.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66BC84F2-D2D4-4F42-9D94-8C032D9EABAC}|..\\MiniHIDS.Core\\MiniHIDS.Core.csproj|c:\\users\\dodo\\documents\\minihids.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|c:\\users\\dodo\\documents\\minihids\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AE332366-A1CD-4DBA-3871-7965573AB1ED}|MiniHIDS.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -43,25 +67,193 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
+              "Title": "MiniHIDS",
+              "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\MiniHIDS.csproj",
+              "RelativeDocumentMoniker": "MiniHIDS.csproj",
+              "ToolTip": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\MiniHIDS.csproj",
+              "RelativeToolTip": "MiniHIDS.csproj",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-03T09:21:24.299Z",
+              "EditorCaption": "",
+              "OwnerCaption": "MiniHIDS"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwBsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-12-03T09:34:34.783Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "MiniHIDS.Core",
               "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS.Core\\MiniHIDS.Core.csproj",
               "RelativeDocumentMoniker": "..\\MiniHIDS.Core\\MiniHIDS.Core.csproj",
               "ToolTip": "C:\\Users\\Dodo\\Documents\\MiniHIDS.Core\\MiniHIDS.Core.csproj",
               "RelativeToolTip": "..\\MiniHIDS.Core\\MiniHIDS.Core.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-07T13:25:09.981Z",
+              "WhenOpened": "2026-12-08T12:38:26.984Z",
               "EditorCaption": "",
               "OwnerCaption": "MiniHIDS.Core"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
+              "Title": "MiniHIDS.Tests",
+              "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS.Tests\\MiniHIDS.Tests.csproj",
+              "RelativeDocumentMoniker": "..\\MiniHIDS.Tests\\MiniHIDS.Tests.csproj",
+              "ToolTip": "C:\\Users\\Dodo\\Documents\\MiniHIDS.Tests\\MiniHIDS.Tests.csproj",
+              "RelativeToolTip": "..\\MiniHIDS.Tests\\MiniHIDS.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-08T12:38:23.997Z",
+              "EditorCaption": "",
+              "OwnerCaption": "MiniHIDS.Tests"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".dockerignore",
+              "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\.dockerignore",
+              "RelativeDocumentMoniker": ".dockerignore",
+              "ToolTip": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\.dockerignore",
+              "RelativeToolTip": ".dockerignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-08T12:27:05.9Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-08T12:38:22.031Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-03T09:34:08.012Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T09:12:37.312Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "entrypoint.sh",
+              "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\entrypoint.sh",
+              "RelativeDocumentMoniker": "entrypoint.sh",
+              "ToolTip": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\entrypoint.sh",
+              "RelativeToolTip": "entrypoint.sh",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|",
+              "WhenOpened": "2026-12-03T09:43:54.119Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dockerfile.cs",
+              "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\Dockerfile.cs",
+              "RelativeDocumentMoniker": "Dockerfile.cs",
+              "ToolTip": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\Dockerfile.cs",
+              "RelativeToolTip": "Dockerfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:29:49.494Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ILogParser.cs",
+              "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS.Core\\Parsing\\ILogParser.cs",
+              "RelativeDocumentMoniker": "..\\MiniHIDS.Core\\Parsing\\ILogParser.cs",
+              "ToolTip": "C:\\Users\\Dodo\\Documents\\MiniHIDS.Core\\Parsing\\ILogParser.cs",
+              "RelativeToolTip": "..\\MiniHIDS.Core\\Parsing\\ILogParser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:27:30.939Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Alert.cs",
+              "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS.Core\\Models\\Alert.cs",
+              "RelativeDocumentMoniker": "..\\MiniHIDS.Core\\Models\\Alert.cs",
+              "ToolTip": "C:\\Users\\Dodo\\Documents\\MiniHIDS.Core\\Models\\Alert.cs",
+              "RelativeToolTip": "..\\MiniHIDS.Core\\Models\\Alert.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:21:45.457Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LogEvent.cs",
+              "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS.Core\\Models\\LogEvent.cs",
+              "RelativeDocumentMoniker": "..\\MiniHIDS.Core\\Models\\LogEvent.cs",
+              "ToolTip": "C:\\Users\\Dodo\\Documents\\MiniHIDS.Core\\Models\\LogEvent.cs",
+              "RelativeToolTip": "..\\MiniHIDS.Core\\Models\\LogEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:20:44.661Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "UnitTest1.cs",
               "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS.Tests\\UnitTest1.cs",
               "RelativeDocumentMoniker": "..\\MiniHIDS.Tests\\UnitTest1.cs",
@@ -70,11 +262,12 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T13:25:05.847Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 14,
               "Title": "Class1.cs",
               "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS.Core\\Class1.cs",
               "RelativeDocumentMoniker": "..\\MiniHIDS.Core\\Class1.cs",
@@ -87,7 +280,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 15,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
@@ -97,72 +290,6 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-12-03T10:19:21.152Z",
               "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T09:12:37.312Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "entrypoint.sh",
-              "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\entrypoint.sh",
-              "RelativeDocumentMoniker": "entrypoint.sh",
-              "ToolTip": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\entrypoint.sh",
-              "RelativeToolTip": "entrypoint.sh",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
-              "Icon": "00000000-0000-0000-0000-000000000000.000000|",
-              "WhenOpened": "2026-12-03T09:43:54.119Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "docker-compose.yml",
-              "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\docker-compose.yml",
-              "RelativeDocumentMoniker": "docker-compose.yml",
-              "ToolTip": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\docker-compose.yml",
-              "RelativeToolTip": "docker-compose.yml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
-              "WhenOpened": "2026-12-03T09:34:34.783Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Dockerfile",
-              "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\Dockerfile",
-              "RelativeDocumentMoniker": "Dockerfile",
-              "ToolTip": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\Dockerfile",
-              "RelativeToolTip": "Dockerfile",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-03T09:34:08.012Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "MiniHIDS",
-              "DocumentMoniker": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\MiniHIDS.csproj",
-              "RelativeDocumentMoniker": "MiniHIDS.csproj",
-              "ToolTip": "C:\\Users\\Dodo\\Documents\\MiniHIDS\\MiniHIDS.csproj",
-              "RelativeToolTip": "MiniHIDS.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-03T09:21:24.299Z",
-              "EditorCaption": "",
-              "OwnerCaption": "MiniHIDS"
             }
           ]
         }

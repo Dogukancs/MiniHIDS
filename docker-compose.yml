@@ -1,22 +1,28 @@
+name: minihids
 services:
-  target-server:
-    build: .
+  target:
+    build:
+      context: ..
+      dockerfile: MiniHIDS/Dockerfile
     container_name: hids-target
+    hostname: target
     ports:
-      - "8080:8080"
-    networks:
-      - lab-net
+      - "8080:8080"   # HIDS paneli
+      - "8081:80"     # nginx
+      - "2222:22"     # SSH
+    networks: [lab]
 
   attacker:
-    image: ubuntu:24.04
+    build:
+      context: .
+      dockerfile_inline: |
+        FROM debian:bookworm-slim
+        RUN apt-get update && apt-get install -y --no-install-recommends \
+            hydra curl openssh-client sshpass iputils-ping \
+            && rm -rf /var/lib/apt/lists/*
     container_name: hids-attacker
-    tty: true
-    stdin_open: true
-    command: >
-      bash -c "DEBIAN_FRONTEND=noninteractive apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y hydra nmap curl && tail -f /dev/null"
-    networks:
-      - lab-net
+    command: sleep infinity
+    networks: [lab]
 
 networks:
-  lab-net:
-    driver: bridge
+  lab:

@@ -7,11 +7,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.Data.Sqlite" Version="11.0.0" />
-    <PackageReference Include="YamlDotNet" Version="18.1.0" />
-  </ItemGroup>
-
-  <ItemGroup>
     <Folder Include="Config\" />
     <Folder Include="Data\" />
     <Folder Include="Services\" />
@@ -19,7 +14,6 @@
 
   <ItemGroup>
     <ProjectReference Include="..\MiniHIDS.Core\MiniHIDS.Core.csproj" />
-    <ProjectReference Include="..\MiniHIDS.Tests\MiniHIDS.Tests.csproj" />
   </ItemGroup>
 
 </Project>
